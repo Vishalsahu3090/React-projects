@@ -1,0 +1,63 @@
+
+/* UserCard.css */
+.user-card {
+  flex: 1 1 350px;    /* grow/shrink, min width 250px */
+  max-width: 400px; 
+  
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.user-card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.user-avatar {
+  height: 64px;
+  width: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #ccc;
+}
+
+.user-name {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.user-role {
+  font-size: 0.9rem;
+  color: #666;
+  text-transform: capitalize;
+}
+
+.user-card-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+.user-info a {
+  color: #0073e6;
+  text-decoration: none;
+}
+
+.user-info a:hover {
+  text-decoration: underline;
+}
